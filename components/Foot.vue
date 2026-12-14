@@ -22,7 +22,7 @@
     <div id="legal">
       <h3>Mentions légales</h3>
       <p>La Commuz' est un projet artistique commun à l'École centrale de Lyon et à emlyon business school.<br>
-        Elle constitue également un club artistique de l'Association des Élèves de l'École Centrale de Lyon.</p>
+        Elle constitue également une section de l'Union Culturelle et Artistique de l'École Centrale de Lyon.</p>
     </div>
     <div id="contact">
       <h3>Contacts</h3>
